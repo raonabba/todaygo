@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+.npm
+
+# Next.js
+.next/
+out/
+build/
+
+# Env
+.env
+.env.local
+.env.production
+
+# Misc
+.DS_Store
+*.log
