@@ -1,4 +1,5 @@
 'use client'
+export const runtime = 'edge'
 import { useParams, useRouter } from 'next/navigation'
 import { usePlans } from '@/hooks/usePlans'
 import { DESTINATIONS } from '@/lib/mockData'
